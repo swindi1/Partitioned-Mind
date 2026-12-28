@@ -1,0 +1,20 @@
+{
+    "advisor_allowed_client_ip": "",
+    "advisor_bind_host": "127.0.0.1",
+    "advisor_bind_port": 8765,
+    "advisor_context_tokens": 8192,
+    "advisor_gateway_url": "http://192.168.1.50:8765/consult",
+    "advisor_model": "qwen3:8b",
+    "advisor_ollama_url": "http://127.0.0.1:11434",
+    "advisor_temperature": 0.2,
+    "data_dir": "data",
+    "gate_max_confidence_to_ask": 0.75,
+    "gate_max_fragment_chars": 500,
+    "gate_max_fragments_per_day": 3,
+    "gate_min_consultation_interval_minutes": 120,
+    "identity_path": "data/identity.md",
+    "inner_context_tokens": 8192,
+    "inner_model": "qwen3:1.7b",
+    "inner_ollama_url": "http://127.0.0.1:11434",
+    "inner_temperature": 0.7
+}

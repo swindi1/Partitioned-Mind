@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "partitioned-mind"
+version = "0.1.0"
+description = "A local-first partitioned AI experiment: a private inner mind, a scarce fragment gate, and an occasional larger advisor."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Tyler Bose-Roberts" }]
+dependencies = []
+
+[project.scripts]
+partitioned-mind = "partitioned_mind.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

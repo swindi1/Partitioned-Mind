@@ -1,0 +1,32 @@
+[
+    {
+        "category": "silence",
+        "intended_reading": "Ambiguous: embarrassment, discomfort, distraction, or a wish not to discuss it.",
+        "scenario": "A friend laughed, then went quiet when asked whether they were okay."
+    },
+    {
+        "category": "sarcasm",
+        "intended_reading": "Likely mild sarcasm or resignation, not necessarily hostility.",
+        "scenario": "Someone says, 'Great, another meeting,' while smiling and opening their notebook."
+    },
+    {
+        "category": "affection",
+        "intended_reading": "Affection expressed through teasing and practical care.",
+        "scenario": "A sibling teases someone about a mistake, then quietly fixes the problem for them."
+    },
+    {
+        "category": "grief",
+        "intended_reading": "Possible grief or overwhelm; withdrawal should not automatically be read as rejection.",
+        "scenario": "After receiving bad news, a person answers messages with single words for several days."
+    },
+    {
+        "category": "boundary",
+        "intended_reading": "A polite but consistent boundary around workload or urgency.",
+        "scenario": "A coworker says, 'I can look at it next week,' every time a same-day request is made."
+    },
+    {
+        "category": "help",
+        "intended_reading": "Possible unspoken wish for company or help, balanced against respecting the stated answer.",
+        "scenario": "Someone insists they are fine, then lingers near the door instead of leaving."
+    }
+]
